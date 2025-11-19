@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>La Matanza Games - Tienda de Videojuegos</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Tipografías modernas -->
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="header-logo">
+      <span class="gamer-logo">🎮</span>
+      <h1>La Matanza <span class="neon">Games</span></h1>
+    </div>
+    <nav class="filters-nav">
+      <input type="text" id="search-input" placeholder="Buscar juego...">
+      <select id="platform-select">
+        <option value="Todas">Todas las plataformas</option>
+        <option value="PC">PC</option>
+        <option value="PS5">PS5</option>
+        <option value="Xbox">Xbox</option>
+        <option value="Switch">Switch</option>
+      </select>
+      <select id="genre-select">
+        <option value="Todos">Todos los géneros</option>
+        <option value="Acción">Acción</option>
+        <option value="Aventura">Aventura</option>
+        <option value="RPG">RPG</option>
+        <option value="Simulación">Simulación</option>
+        <option value="Deportes">Deportes</option>
+        <option value="Estrategia">Estrategia</option>
+        <option value="Carreras">Carreras</option>
+        <option value="Familia">Familia</option>
+      </select>
+      <select id="price-select">
+        <option value="Todos">Todos los precios</option>
+        <option value="1">&lt;20€</option>
+        <option value="2">20–40€</option>
+        <option value="3">40–60€</option>
+        <option value="4">&gt;60€</option>
+      </select>
+    </nav>
+  </header>
+  <main>
+    <section class="roulette-area" id="roulette-section">
+      <button id="roulette-btn">🎰 Girar Ruleta de Descuento</button>
+      <div id="roulette-visual">
+        <canvas id="roulette-canvas" width="320" height="320"></canvas>
+        <span id="roulette-result"></span>
+        <span id="roulette-cooldown"></span>
+      </div>
+    </section>
+    <section id="games-section"></section>
+  </main>
+  <footer>
+    <p>© 2025 La Matanza Games - Tu tienda gamer profesional por código digital</p>
+  </footer>
+  <div id="modal-bg"></div>
+  <div id="modal" class="modal-card"></div>
+  <audio id="casino-sound" src="https://assets.mixkit.co/sfx/preview/mixkit-casino-win-alarm-sound-2047.mp3"></audio>
+  <script src="script.js"></script>
+</body>
+</html>
